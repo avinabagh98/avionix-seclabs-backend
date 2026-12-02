@@ -1,0 +1,8 @@
+*.md
+!README.md
+
+
+.env
+
+__pycache__/
+.vscode/

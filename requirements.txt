@@ -1,0 +1,6 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+netmiko>=4.4.0
+paramiko==2.11.0
+pydantic>=2.9.0
+requests

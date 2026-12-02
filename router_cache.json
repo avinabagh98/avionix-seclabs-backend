@@ -1,0 +1,140 @@
+{
+  "R_HQ_IP": {
+    "router": "R_HQ_IP",
+    "host_ip": "192.168.184.10",
+    "last_synced": "2026-11-29T07:50:17.004052+00:00",
+    "interfaces": [
+      {
+        "name": "FastEthernet0/0",
+        "short_name": "f0/0",
+        "vlan_id": null,
+        "ip_address": null,
+        "subnet_mask": null,
+        "acl_in": null,
+        "acl_out": null
+      },
+      {
+        "name": "FastEthernet0/0.10",
+        "short_name": "f0/0.10",
+        "vlan_id": 10,
+        "ip_address": "10.10.10.1",
+        "subnet_mask": "255.255.255.0",
+        "acl_in": null,
+        "acl_out": null
+      },
+      {
+        "name": "FastEthernet0/0.20",
+        "short_name": "f0/0.20",
+        "vlan_id": 20,
+        "ip_address": "10.10.20.1",
+        "subnet_mask": "255.255.255.0",
+        "acl_in": null,
+        "acl_out": "100"
+      },
+      {
+        "name": "FastEthernet0/0.99",
+        "short_name": "f0/0.99",
+        "vlan_id": 99,
+        "ip_address": "192.168.184.10",
+        "subnet_mask": "255.255.255.0",
+        "acl_in": null,
+        "acl_out": null
+      },
+      {
+        "name": "FastEthernet0/1",
+        "short_name": "f0/1",
+        "vlan_id": null,
+        "ip_address": "10.1.1.1",
+        "subnet_mask": "255.255.255.252",
+        "acl_in": null,
+        "acl_out": null
+      },
+      {
+        "name": "FastEthernet1/0",
+        "short_name": "f1/0",
+        "vlan_id": null,
+        "ip_address": "10.2.1.1",
+        "subnet_mask": "255.255.255.252",
+        "acl_in": null,
+        "acl_out": null
+      },
+      {
+        "name": "FastEthernet2/0",
+        "short_name": "f2/0",
+        "vlan_id": null,
+        "ip_address": "10.3.1.1",
+        "subnet_mask": "255.255.255.252",
+        "acl_in": null,
+        "acl_out": null
+      }
+    ],
+    "acls": [
+      {
+        "name": "100",
+        "type": "Extended",
+        "rules": [
+          {
+            "sequence": 10,
+            "action": "deny",
+            "protocol": "ip",
+            "source": "10.10.10.0",
+            "source_wildcard": "0.0.0.255",
+            "source_port": null,
+            "destination": "10.10.20.0",
+            "destination_wildcard": "0.0.0.255",
+            "destination_port": null
+          },
+          {
+            "sequence": 20,
+            "action": "deny",
+            "protocol": "ip",
+            "source": "10.20.30.0",
+            "source_wildcard": "0.0.0.255",
+            "source_port": null,
+            "destination": "10.10.20.0",
+            "destination_wildcard": "0.0.0.255",
+            "destination_port": null
+          },
+          {
+            "sequence": 30,
+            "action": "deny",
+            "protocol": "ip",
+            "source": "10.30.50.0",
+            "source_wildcard": "0.0.0.255",
+            "source_port": null,
+            "destination": "10.10.20.0",
+            "destination_wildcard": "0.0.0.255",
+            "destination_port": null
+          },
+          {
+            "sequence": 40,
+            "action": "deny",
+            "protocol": "ip",
+            "source": "10.40.50.0",
+            "source_wildcard": "0.0.0.255",
+            "source_port": null,
+            "destination": "10.10.20.0",
+            "destination_wildcard": "0.0.0.255",
+            "destination_port": null
+          },
+          {
+            "sequence": 50,
+            "action": "permit",
+            "protocol": "ip",
+            "source": "any",
+            "source_wildcard": "",
+            "source_port": null,
+            "destination": "any",
+            "destination_wildcard": "",
+            "destination_port": null
+          }
+        ]
+      }
+    ],
+    "vty_security": {
+      "vty_found": true,
+      "protected": false,
+      "access_class": null
+    }
+  }
+}
